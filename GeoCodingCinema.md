@@ -1,6 +1,0 @@
-Welcome to the GeoCodingCinema wiki!
-
-This is the implementation diagram for the GeoCodingCinema's Diagram.
-
-[Diagrama](https://github.com/gabrielamenocal/GeoCodingCinema/blob/master/GeoCinemaImplementation.jpg).
-
